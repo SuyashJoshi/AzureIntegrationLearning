@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ERP360.Application/ERP360.Application.csproj" />
+  <Project Path="ERP360.Domain/ERP360.Domain.csproj" />
+  <Project Path="ERP360.Infrastructure/ERP360.Infrastructure.csproj" />
+  <Project Path="ERP360/ERP360.API.csproj" />
+</Solution>
